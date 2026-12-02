@@ -86,6 +86,21 @@ Không cần mật khẩu cũ nhưng **luôn xóa danh sách máy giáo viên** 
 - Bộ gỡ tự xóa các chính sách chặn web / luật tường lửa mà SmartLabVN đã đặt.
 - **Không bao giờ xóa** `Documents\SmartLabVN` (bài nhận / bài nộp của học sinh) — tự xóa nếu cần.
 
+### Quên mật khẩu phòng máy nhưng cần gỡ máy học sinh
+
+Giáo viên và học sinh đều quên mật khẩu vẫn gỡ được — chỉ cần **tài khoản Administrator** của máy học sinh (mật khẩu phòng máy chỉ là rào phụ, admin luôn vượt qua được). Làm trên máy học sinh:
+
+**Cách 1 — đặt mật khẩu mới rồi gỡ (khuyên dùng):**
+1. Mở **Command Prompt → Run as administrator**.
+2. Chạy `"C:\Program Files\SmartLabVN\HocSinh\smartlab-agent.exe" reset-password --forgot` → nhập mật khẩu mới hai lần (không hỏi mật khẩu cũ; danh sách máy giáo viên đã ghép bị xóa).
+3. *Settings → Apps → SmartLabVN Học sinh → Uninstall* → nhập mật khẩu mới.
+
+**Cách 2 — bỏ hẳn mật khẩu rồi gỡ:**
+1. Command Prompt (admin): `del "C:\ProgramData\SmartLabVN\room_password.txt"`
+2. Gỡ trong *Settings → Apps*. Máy không còn mật khẩu phòng máy thì bộ gỡ chỉ cần quyền admin.
+
+Giáo viên quên mật khẩu không ảnh hưởng gì (app giáo viên không lưu mật khẩu). Nếu quên luôn **mật khẩu Administrator của Windows** thì không gỡ được từ trong Windows — phải lấy lại quyền admin trước (khôi phục tài khoản Microsoft hoặc cài lại Windows).
+
 ### Máy giáo viên
 
 - *Settings → Apps → SmartLabVN Giáo viên → Uninstall*. Được hỏi có xóa dữ liệu (`%APPDATA%\SmartLabVN`: danh sách máy, cài đặt) không. Không xóa `Documents\SmartLabVN` (bài đã thu, ảnh chụp, file xuất).
