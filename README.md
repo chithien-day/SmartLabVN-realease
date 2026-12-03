@@ -56,7 +56,7 @@ SmartLabVN-HocSinh-Setup-x.y.z.exe /VERYSILENT /ROOMPASSWORD=matkhau_phong_may
 
 ## 3. Đổi mật khẩu phòng máy
 
-**Cách 1 — từ máy giáo viên (cả lớp cùng lúc):** *Thêm (⋯) → Đổi mật khẩu phòng máy…* Áp cho máy đang chọn, hoặc cả lớp nếu không chọn máy nào. Có tùy chọn *"Gỡ quyền các máy giáo viên khác"* (mặc định tắt — chỉ bật khi muốn thu hồi quyền của máy giáo viên cũ).
+**Cách 1 — từ máy giáo viên (cả lớp cùng lúc):** *nút ⚙ Cài đặt (góc phải thanh công cụ) → Đổi mật khẩu phòng máy…* Áp cho máy đang chọn, hoặc cả lớp nếu không chọn máy nào. Có tùy chọn *"Gỡ quyền các máy giáo viên khác"* (mặc định tắt — chỉ bật khi muốn thu hồi quyền của máy giáo viên cũ).
 
 **Cách 2 — ngay tại máy học sinh** (cần tài khoản Administrator):
 
@@ -114,7 +114,7 @@ Giáo viên quên mật khẩu không ảnh hưởng gì (app giáo viên không
    - dữ liệu theo dõi chỉ nằm trong bộ nhớ, chỉ ghi ra file khi giáo viên bấm *Xuất…* — hãy bảo quản và xóa khi hết nhu cầu.
    Học sinh luôn nhận thông báo *"Máy này có thể được giáo viên giám sát trong giờ học"* một lần mỗi lần đăng nhập, và **ô mật khẩu không bao giờ bị ghi lại**, kể cả ở chế độ "Quan sát kín".
 3. **Mất bài chưa lưu.** Các lệnh *Tắt máy / Khởi động lại / Đăng xuất / Đóng ứng dụng* làm học sinh mất bài chưa lưu — app luôn hỏi xác nhận, hãy nhắc học sinh lưu bài trước.
-4. **Chặn web không tuyệt đối.** Chặn web hoạt động với Chrome, Edge, Firefox; trình duyệt khác, VPN, proxy, địa chỉ IP trực tiếp có thể lách. Dùng *Danh sách trắng ứng dụng* hoặc *Ngắt Internet* nếu cần chặn chặt. Firefox cần mở lại mới áp chính sách.
+4. **Chặn web không tuyệt đối.** Chặn web hoạt động với Chrome, Edge, Firefox; trình duyệt khác, VPN, proxy, địa chỉ IP trực tiếp có thể lách. Dùng *Danh sách cho phép ứng dụng* hoặc *Ngắt Internet* nếu cần chặn chặt. Firefox cần mở lại mới áp chính sách.
 5. **Không bị kẹt.** Nếu máy giáo viên tắt / mất mạng: khóa màn hình, chặn chuột-phím, trình chiếu tự tắt sau tối đa 2 phút; chặn web / ngắt Internet tự gỡ sau 10 phút. Ctrl+Alt+Del luôn dùng được.
 6. **Cảnh báo SmartScreen / diệt virus.** Bộ cài chưa có chữ ký số nên Windows có thể hiện *"Windows protected your PC"* → *More info → Run anyway*. Một số phần mềm diệt virus có thể cảnh báo vì chương trình chụp màn hình / theo dõi bàn phím (đúng chức năng) — chỉ tải bộ cài từ kho chính thức này.
 7. **Bảo vệ mật khẩu phòng máy.** Ai biết mật khẩu đều ghép được máy giáo viên của mình vào lớp. Đổi mật khẩu khi có người rời đi hoặc nghi bị lộ; dùng mật khẩu dài (≥ 10 ký tự).
