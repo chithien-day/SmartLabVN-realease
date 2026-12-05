@@ -39,6 +39,8 @@ Kho này chỉ chứa **bộ cài đã build sẵn**. Có hai bộ cài:
 SmartLabVN-HocSinh-Setup-x.y.z.exe /VERYSILENT /ROOMPASSWORD=matkhau_phong_may
 ```
 
+Cài lại lên máy **đã có** mật khẩu phòng máy: không có `/ROOMPASSWORD` thì giữ mật khẩu cũ; muốn đổi phải kèm mật khẩu hiện tại `/OLDPASSWORD=matkhau_cu` (thiếu hoặc sai → giữ mật khẩu cũ). Cài có giao diện cũng vậy: muốn đổi phải nhập mật khẩu hiện tại.
+
 > ⚠️ Mật khẩu ghi trong script / dòng lệnh có thể bị lộ (lịch sử lệnh, file `.bat`, log cài đặt). Không bật `/LOG` khi có `/ROOMPASSWORD`, xóa script sau khi dùng, đổi mật khẩu nếu nghi bị lộ.
 
 ### 2.2. Máy giáo viên
