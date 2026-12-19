@@ -1,0 +1,32 @@
+ĐIỀU KHOẢN SỬ DỤNG PHẦN MỀM SMARTLABVN
+
+Bản quyền (c) 2026 Chí Thiện. Bảo lưu mọi quyền.
+
+SmartLabVN (gồm ứng dụng giáo viên, phần mềm máy học sinh, bộ cài và tài liệu đi kèm, sau đây gọi là "Phần mềm") là phần mềm thương mại,
+được bảo hộ theo pháp luật Việt Nam về sở hữu trí tuệ và các điều ước quốc tế liên quan. Phần mềm được cấp phép sử dụng, không bán đứt
+quyền sở hữu.
+
+1. Cấp phép
+   a) Ứng dụng giáo viên chỉ được sử dụng khi có key bản quyền hợp lệ do tác giả hoặc đại lý được ủy quyền cấp. Mỗi key gắn với một máy
+      giáo viên, giới hạn số máy học sinh và thời hạn / hạn cập nhật ghi trong key.
+   b) Phần mềm máy học sinh được cài miễn phí, chỉ để dùng cùng ứng dụng giáo viên có key hợp lệ.
+   c) Bộ cài trong kho này được phép tải về và cài đặt cho mục đích trên.
+
+2. Hạn chế. Người sử dụng không được:
+   a) dịch ngược, giải mã, tháo rời, sửa đổi Phần mềm, hoặc vô hiệu hóa / né tránh cơ chế kiểm tra bản quyền;
+   b) tạo, chia sẻ, mua bán key không do tác giả hoặc đại lý được ủy quyền cấp; dùng một key cho nhiều máy giáo viên;
+   c) cho thuê, bán lại, phân phối lại Phần mềm dưới tên khác hoặc như một phần của sản phẩm khác khi chưa có đồng ý bằng văn bản.
+
+3. Dữ liệu và quyền riêng tư. Phần mềm có chức năng giám sát máy học sinh. Đơn vị sử dụng tự chịu trách nhiệm thông báo, xin đồng ý và
+   xử lý dữ liệu cá nhân theo quy định pháp luật (Nghị định 13/2023/NĐ-CP) và quy định của nhà trường. Phần mềm không gửi dữ liệu học sinh
+   ra ngoài mạng nội bộ.
+
+4. Không bảo đảm. Phần mềm được cung cấp "như hiện có". Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm cho thiệt hại gián
+   tiếp, mất dữ liệu hoặc gián đoạn dạy học phát sinh từ việc sử dụng Phần mềm. Quyền lợi bảo hành / hỗ trợ (nếu có) theo hợp đồng mua key.
+
+5. Chấm dứt. Vi phạm các điều trên thì quyền sử dụng tự chấm dứt; tác giả có quyền thu hồi key mà không hoàn phí.
+
+6. Thành phần bên thứ ba. Phần mềm có dùng thư viện và phông chữ mã nguồn mở (giấy phép MIT, Apache-2.0, SIL Open Font License…).
+   Các thành phần đó giữ nguyên giấy phép riêng của chúng; điều khoản này không hạn chế quyền mà các giấy phép đó trao.
+
+Liên hệ cấp key, hỗ trợ: Chí Thiện — https://github.com/chithien-day

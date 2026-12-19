@@ -1,0 +1,9 @@
+{
+    "version":  "0.1.48",
+    "date":  "2026-12-19",
+    "notes":  null,
+    "teacher_url":  "https://raw.githubusercontent.com/chithien-day/SmartLabVN-realease/main/SmartLabVN-GiaoVien-Setup-0.1.48.exe",
+    "student_url":  "https://raw.githubusercontent.com/chithien-day/SmartLabVN-realease/main/SmartLabVN-HocSinh-Setup-0.1.48.exe",
+    "student_sig":  "https://raw.githubusercontent.com/chithien-day/SmartLabVN-realease/main/SmartLabVN-HocSinh-Setup-0.1.48.exe.sig",
+    "student_sha256":  "f70c7b8f21e0270fff29233d4aa739dbcdf9dbd917e72e0408e9a5b088bff052"
+}
