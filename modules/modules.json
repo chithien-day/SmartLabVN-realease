@@ -1,0 +1,19 @@
+{
+  "modules": "game thi",
+  "game.name": "Game",
+  "game.desc": "Trò chơi học tập trên máy học sinh, soạn đề hoặc nhập từ Word ngay trong Game: Ai nhanh hơn, Kéo co, Đào kho báu, Chiếm đất, Đua gõ phím, Đánh trùm",
+  "game.version": "1.5.1",
+  "game.min_app": "0.1.69",
+  "game.giaovien.sha256": "c77da0ad4d963156075a3e1120a7fb540daad829d6a6ae636f364b95244a7369",
+  "game.giaovien.sig": "kJ0cdUjNsS1MA0j6CygtMbrrxJUL12j0mMj8FUofAZETa0FnyY4z/URjKyKsj9+zoJtr0FIBAa9bDkOUXEKGDQ==",
+  "game.hocsinh.sha256": "8c010c8cd1bb189ea4be82ab12bc5105711845d7202208e6b32564298a126f88",
+  "game.hocsinh.sig": "qG99nvD3MK8Gvzm7bjk7T5j8NgRRdmwEGNpvBzi5darcCPHqhS8vHcLqPIF0iGvcMLKxB0blLHpprrStB6ZVAQ==",
+  "thi.name": "Thi",
+  "thi.desc": "Soạn đề nhiều dạng câu, có công thức, hình, tiếng, video; tổ chức thi trên máy học sinh, tự thu bài và chấm điểm",
+  "thi.version": "1.6.4",
+  "thi.min_app": "0.1.69",
+  "thi.giaovien.sha256": "fd38924a218ee4c0c545596bf7b0da5c4872670e8afc849b693481c5b6894e9c",
+  "thi.giaovien.sig": "WT2W4wc0Qx6nh1Hh8oFiLKk7gxFCnCJ9ydYilfX/T9OOWrTTHWvvA3LNl6pb0JhqjOUJjOX2iWY52s5EOt9wDA==",
+  "thi.hocsinh.sha256": "18af95930abd9f86880aa8fbe404b7c4724bd66be1405d9e5bd1bbd5d3c9072f",
+  "thi.hocsinh.sig": "ln+XISHcSYzsAZgk/zL4HYmO6ZS6bCVBufyUC0G+3uMPkKNj6HjgPFLRFOL73fEa88ZBd9niKoswaJFmkjHHAA=="
+}
